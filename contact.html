@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | Joshua Djendje</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Joshua D.</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="work.html">Work</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Get In Touch</h1>
+        <p>Have an inquiry, project proposal, or simply want to chat about tech, volleyball, or anime? Use the channels below.</p>
+
+        <div class="contact-section">
+            <form class="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Your Name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="Your Email address">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Type your message here..."></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+
+            <div class="contact-info">
+                <h3>Contact Details</h3>
+                <p><strong>Email:</strong> joshuajairdjendje@gmail.com</p>
+                <p><strong>Phone:</strong> +597 8532988</p>
+                
+                <h3>Networks</h3>
+                <ul class="social-links">
+                    <li><a href="https://github.com/username" target="_blank">GitHub</a></li>
+                    <li><a href="https://linkedin.com/in/username" target="_blank">LinkedIn</a></li>
+                    <li><a href="https://x.com/username" target="_blank">X (Twitter)</a></li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Joshua Djendje. All rights reserved.</p>
+    </footer>
+<script src="js/about.js"></script>
+</body>
+</html>
